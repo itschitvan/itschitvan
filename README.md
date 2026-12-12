@@ -1,170 +1,161 @@
+<!--
+  CHITVAN SHARMA / PERSONAL RESEARCH & ENGINEERING PROFILE
+  Visual direction: editorial minimalism with experimental neon accents.
+  Projects are marked as concepts until there is public code and measured evidence.
+-->
+
 <div align="center">
 
-<img src="./assets/hero.svg" alt="Chitvan Sharma — Computational Research Lab" width="100%" />
+<img src="./assets/hero.svg" alt="Chitvan Sharma | Data Science, Artificial Intelligence and Machine Learning" width="100%" />
 
 <br/>
 
-**COMPUTER SCIENCE × DATA SCIENCE × MACHINE LEARNING**
+**INNOVATION → DATA SCIENCE → AI / ML**
 
-<sub>Building systems to investigate how data, algorithms and intelligence behave.</sub>
+`New Delhi, India` &nbsp; · &nbsp; `B.Tech CSE (Data Science)` &nbsp; · &nbsp; `GTBIT · GGSIPU`
 
-<br/><br/>
+<br/>
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-IN%20PROGRESS-101827?style=for-the-badge&labelColor=101827&color=00d9ff)](https://github.com/itschitvan)
-[![Research](https://img.shields.io/badge/RESEARCH-EXPERIMENTAL-101827?style=for-the-badge&labelColor=101827&color=a78bfa)](#research--engineering-lab)
-[![Focus](https://img.shields.io/badge/FOCUS-CSE%20%2F%20DS%20%2F%20ML-101827?style=for-the-badge&labelColor=101827&color=00d9ff)](#research--engineering-lab)
+<a href="https://www.linkedin.com/in/chitvan-sharma-2482b5276/"><img src="https://img.shields.io/badge/LINKEDIN-LET'S_CONNECT-16212B?style=for-the-badge&labelColor=10151C&color=78dccc" alt="Connect on LinkedIn" /></a>
+<a href="https://github.com/itschitvan?tab=repositories"><img src="https://img.shields.io/badge/GITHUB-EXPLORE_MY_WORK-16212B?style=for-the-badge&labelColor=10151C&color=a5a0ef" alt="Explore GitHub repositories" /></a>
 
-</div>
+<sub><a href="#01--the-story">THE STORY</a> &nbsp;·&nbsp; <a href="#02--recognition">RECOGNITION</a> &nbsp;·&nbsp; <a href="#03--the-journey">JOURNEY</a> &nbsp;·&nbsp; <a href="#04--the-next-frontier">NEXT FRONTIER</a> &nbsp;·&nbsp; <a href="#05--beyond-the-screen">BEYOND THE SCREEN</a></sub>
 
----
-
-<table>
-<tr><td width="54%" valign="top">
-
-### `01 / THE PERSON BEHIND THE TERMINAL`
-
-I'm **Chitvan Sharma**, a B.Tech **Computer Science & Engineering (Data Science)** student at **GTBIT, GGSIPU, Delhi**.
-
-I'm interested in building tools that do more than make predictions: tools that **test assumptions, expose failure modes, and make complex systems understandable**.
-
-My interests span **data science, machine learning, algorithms, distributed systems, and research engineering**.
-
-> My approach: build → measure → break → understand → improve.
-
-</td><td width="46%" valign="top">
-
-### `CURRENT SIGNAL`
-
-```text
-LOCATION     Delhi, India
-DISCIPLINE   Computer Science / Data Science
-EXPLORING    ML reliability & data systems
-BUILD MODE   Research-driven prototypes
-PRIORITY     Reproducible experiments
-STATUS       Learning in public
-```
-
-**Looking toward:** research collaborations, rigorous experiments, and impactful software.
-
-</td></tr>
-</table>
-
-## `02 / RESEARCH & ENGINEERING LAB`
-
-<div align="center">
-<img src="./assets/lab.svg" alt="Three divisions of the lab: Data, Intelligence, Engineering" width="100%" />
 </div>
 
 <br/>
 
-| Division | What I want to investigate | Tools & ideas |
-|:--|:--|:--|
-| **01 · DATA SYSTEMS** | Data provenance, anomalies, geospatial systems, statistical evidence | Python · SQL · statistics · graphs |
-| **02 · INTELLIGENT SYSTEMS** | Model failures, robustness, interpretability, continual learning | PyTorch · scikit-learn · evaluation |
-| **03 · ENGINEERING SYSTEMS** | Distributed failure, algorithmic behavior, reproducible tooling | DSA · testing · systems design |
+## 01 / THE STORY
 
-## `03 / EXPERIMENT QUEUE`
+### From building ideas to understanding how intelligent systems work.
 
-> **These are planned or in-development concepts, not completed research results.** Repositories and measured findings will be linked as they become available.
+I'm **Chitvan Sharma**, pursuing **Computer Science & Engineering (Data Science)** at **Guru Tegh Bahadur Institute of Technology, GGSIPU** in Delhi.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+My background is unusual for an aspiring AI/ML engineer: before having a deep technical foundation, I spent time **competing independently in innovation challenges**, exploring entrepreneurship, and working across operations, marketing, and website-related responsibilities.
 
-### 🧬 MODEL AUTOPSY
-**ML diagnostics / failure analysis**
+Now I'm deliberately starting the next chapter: **learning the foundations of Data Science, Machine Learning, and AI while building projects that turn questions into reproducible experiments.**
 
-An experimental workbench for investigating *where* models fail—not just reporting a single accuracy score.
+**What this page is:** an honest record of what I've accomplished, what I am learning, and what I'm working toward.
 
-`error analysis` `distribution shift` `calibration`
+**What this page isn't:** a claim that I'm already an expert programmer, published researcher, or creator of completed projects that are still just ideas.
 
-**Status:** Planned prototype
+<br/>
 
-</td>
-<td width="50%" valign="top">
+## 02 / RECOGNITION
 
-### 🗺️ SHADOW CITY
-**Urban data science / spatial equity**
+<div align="center">
+<img src="./assets/impact.svg" width="100%" alt="Competition achievements: two first places, top 100 of 45,000-plus teams, second place at IIT Jodhpur, top five at IIT Roorkee" />
+</div>
 
-Exploring how urban accessibility changes across neighborhoods, indicators and measurement choices.
-
-`geospatial` `network science` `statistics`
-
-**Status:** Concept
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### 🕳️ DATA ARCHAEOLOGIST
-**Data forensics / change detection**
-
-Investigating undocumented shifts, schema changes and anomalies in evolving datasets.
-
-`data quality` `change points` `pipelines`
-
-**Status:** Concept
-
-</td>
-<td valign="top">
-
-### ⚡ CHAOS ENGINE
-**Distributed systems / resilience**
-
-A controlled environment for exploring service failures, retries and recovery behavior.
-
-`distributed systems` `simulation` `testing`
-
-**Status:** Concept
-
-</td>
-</tr>
-</table>
+**Independent entries. National stages. A lot of learning along the way.**
 
 <details>
-<summary><b>↳ Future explorations: MEMORY MACHINE · Arogya One · ArogyaSaathi</b></summary>
+<summary><b>↳ Open the full competition record</b></summary>
+
 <br/>
 
-- **MEMORY MACHINE** — an experimental continual-learning lab for measuring forgetting.
-- **Arogya One** and **ArogyaSaathi** — personal healthcare technology ideas; details and implementations to be published when ready.
+| Event | Result |
+| --- | --- |
+| **IIT BHU · E-Summit 2025** | 🥇 **1st position** |
+| **IIIT Delhi · Inclusive Innovation Sprint** | 🥇 **1st position** |
+| **IIT Jodhpur · Uxpert** | 🥈 **2nd position** |
+| **IIT Delhi · CYI by SBI** | **Top 100 funding round** among **45,000+ nationwide teams** |
+| **IIT Roorkee** | **Top 5 finalist** among **1,500+ teams** |
+| **IIT BHU · Design Rush** | **National finalist** |
+| **Google · Build with India** | **Top 5,000** among **25,000 participants** |
+
+These results represent my **solo participation**.
+
+[College achievements record ↗](https://www.gtbit.ac.in/datascience)
 
 </details>
 
-## `04 / TOOLKIT`
+<br/>
+
+## 03 / THE JOURNEY
 
 <div align="center">
-
-![Python](https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=59caff)
-![C++](https://img.shields.io/badge/C++-111827?style=for-the-badge&logo=cplusplus&logoColor=59caff)
-![SQL](https://img.shields.io/badge/SQL-111827?style=for-the-badge&logo=postgresql&logoColor=59caff)
-![Git](https://img.shields.io/badge/Git-111827?style=for-the-badge&logo=git&logoColor=ff8b8b)
-![PyTorch](https://img.shields.io/badge/PyTorch-111827?style=for-the-badge&logo=pytorch&logoColor=ff8b8b)
-![scikit--learn](https://img.shields.io/badge/scikit--learn-111827?style=for-the-badge&logo=scikitlearn&logoColor=ffcf70)
-
-<sub>Technologies I use or am actively learning—not a claim of expertise in every tool.</sub>
-
+<img src="./assets/journey.svg" width="100%" alt="Three chapters: innovation, operations, and learning Data Science and AI/ML from first principles" />
 </div>
 
-## `05 / OPEN-SOURCE TELEMETRY`
+### Experience beyond the code
+
+**Head of TLO & Operations Coordinator**  
+*Commonwealth Games-related operations · New Delhi · 2026*
+
+Experience coordinating people and operational responsibilities in a sports-event context.
+
+**Founder's Office Intern · InstallatGenics**  
+*Completed internship*
+
+Worked across functions including **website-related work, marketing, and other startup responsibilities**—an inside look at the way an early-stage business runs.
+
+The common thread across both experiences: making ideas happen with limited time, many moving parts, and real constraints.
+
+<br/>
+
+## 04 / THE NEXT FRONTIER
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=itschitvan&show_icons=true&hide_border=true&bg_color=0b1020&title_color=5ce1ff&text_color=cbd5e1&icon_color=a78bfa" height="165" alt="GitHub activity statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=itschitvan&layout=compact&hide_border=true&bg_color=0b1020&title_color=5ce1ff&text_color=cbd5e1" height="165" alt="Public repository language breakdown" />
-
-<sub>Live third-party widgets reflect publicly available GitHub activity; they may occasionally be unavailable.</sub>
-
+<img src="./assets/lab.svg" width="100%" alt="Learning directions: Data Science, Artificial Intelligence and Engineering" />
 </div>
+
+I'm currently building my technical foundations and exploring questions such as:
+
+- **Data Science** — What can data tell us, and when can it mislead us?
+- **AI & Machine Learning** — Why do models fail, drift, forget, or generalize?
+- **Research Engineering** — How can we design experiments that others can reproduce?
+
+### CONCEPT BOARD / RESEARCH IDEAS
+
+<div align="center">
+<img src="./assets/experiments.svg" width="100%" alt="Proposed projects: Model Autopsy, Data Archaeologist, and Shadow City" />
+</div>
+
+**Future experiments under consideration:** `MEMORY MACHINE` · `CHAOS ENGINE` · `COUNTERFACTUAL LAB`
+
+**Personal ideas in incubation:** `AROGYA ONE` · `AROGYASAATHI`
+
+> **Status note:** These are **project concepts**, not completed, deployed applications or published research. As I implement and validate them, I'll replace concepts with repository links, demos, tests, datasets, and honest results.
+
+### How I want to work
+
+```text
+ASK AN INTERESTING QUESTION
+       ↓
+BUILD A SMALL, TESTABLE SYSTEM
+       ↓
+RUN REAL EXPERIMENTS
+       ↓
+DOCUMENT FAILURE MODES
+       ↓
+IMPROVE — AND REPEAT
+```
+
+<br/>
+
+## 05 / BEYOND THE SCREEN
+
+<div align="center">
+<img src="./assets/outside.svg" width="100%" alt="Interests beyond technology: cycling, mountaineering, cricket, entrepreneurship" />
+</div>
+
+I enjoy **cycling**, **mountaineering**, **cricket**, and the creative chaos of **entrepreneurship**. They remind me that perseverance, strategy, curiosity, and teamwork matter just as much outside the screen.
+
+<br/>
+
+<div align="center">
 
 ---
 
-<div align="center">
+### THERE'S MORE TO BUILD.
 
-### `THE LAB IS UNDER CONSTRUCTION`
+**Not documenting perfection. Documenting progress.**
 
-**Curiosity is the input. Experiments are the process. Evidence is the output.**
+I'm interested in connecting with people who care about **Data Science, AI/ML, thoughtful engineering, and meaningful problems**.
 
-<sub>Designed as a living research notebook · Updated as projects become real</sub>
+[**CONNECT ON LINKEDIN ↗**](https://www.linkedin.com/in/chitvan-sharma-2482b5276/) &nbsp;&nbsp; / &nbsp;&nbsp; [**EXPLORE GITHUB ↗**](https://github.com/itschitvan)
+
+<sub>CHITVAN SHARMA · NEW DELHI · THE WORK CONTINUES</sub>
 
 </div>
