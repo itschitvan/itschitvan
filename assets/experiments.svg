@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 386" width="1200" height="386" role="img" aria-label="Project concept board: Model Autopsy, Data Archaeologist, Shadow City">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0c1018"/><stop offset="1" stop-color="#141723"/></linearGradient><linearGradient id="primary" x1="0" y1="0" x2="1" y2=".3"><stop stop-color="#162b32"/><stop offset="1" stop-color="#151b2c"/></linearGradient></defs>
+<rect width="1200" height="386" rx="16" fill="url(#bg)"/>
+<text x="35" y="43" font-family="monospace" letter-spacing="2.3" font-size="13" fill="#9af8e8">THE EXPERIMENT QUEUE</text><text x="1165" y="43" text-anchor="end" font-family="monospace" font-size="12" fill="#82919f" letter-spacing="1.2">ALL CONCEPTS / NO FABRICATED RESULTS</text><path d="M35 60H1165" stroke="#38464f"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<rect x="35" y="78" width="558" height="270" rx="12" fill="url(#primary)" stroke="#467f7d"/>
+<rect x="56" y="101" width="112" height="26" rx="13" fill="#25463f"/><text x="112" y="119" font-family="monospace" font-size="11.5" text-anchor="middle" fill="#aafceb">CONCEPT 001</text>
+<text x="56" y="167" font-size="45" font-weight="800" fill="#eef7f6">MODEL</text><text x="56" y="216" font-size="45" font-weight="800" fill="#92f6e9">AUTOPSY.</text>
+<text x="58" y="251" font-size="16" fill="#b9cbd0">Find the failures hiding behind accuracy.</text>
+<text x="58" y="322" font-family="monospace" font-size="12" letter-spacing=".6" fill="#a0b9c5">ML EVALUATION  /  ROBUSTNESS  /  ERROR ANALYSIS</text>
+<g opacity=".75" fill="none" stroke="#9de5e2"><path d="M400 138L423 171 444 163 465 202 487 181 504 226 534 177 553 208" stroke-width="3"/><path d="M400 250H553M412 125V251" stroke-width="1" stroke-opacity=".25"/><circle cx="504" cy="226" r="6" fill="#a6fcee" stroke="none"/></g>
+<rect x="610" y="78" width="555" height="129" rx="12" fill="#1a202b" stroke="#464d5d"/>
+<text x="633" y="111" font-family="monospace" letter-spacing="1.3" font-size="11.8" fill="#b9aaff">CONCEPT 002 / DATA SYSTEMS</text>
+<text x="633" y="151" font-size="31" font-weight="750" fill="#eff4f5">DATA ARCHAEOLOGIST</text>
+<text x="633" y="180" font-size="15" fill="#aabcc3">Investigating hidden shifts in evolving datasets.</text>
+<g fill="#b3a7ff"><circle cx="1101" cy="110" r="4"/><circle cx="1127" cy="110" r="4" opacity=".5"/></g>
+<rect x="610" y="219" width="555" height="129" rx="12" fill="#18242b" stroke="#426366"/>
+<text x="633" y="252" font-family="monospace" letter-spacing="1.3" font-size="11.8" fill="#9cf6e6">CONCEPT 003 / DATA SCIENCE</text>
+<text x="633" y="292" font-size="31" font-weight="750" fill="#eff4f5">SHADOW CITY</text>
+<text x="633" y="321" font-size="15" fill="#aabcc3">Mapping unequal urban access through open data.</text>
+<g fill="#8ce9da"><circle cx="1101" cy="249" r="4"/><circle cx="1127" cy="249" r="4" opacity=".5"/></g>
+</g><rect x=".6" y=".6" width="1198.8" height="384.8" rx="15" fill="none" stroke="#303946"/>
+</svg>
