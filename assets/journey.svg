@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 234" width="1200" height="234" role="img" aria-label="Journey: competition achievements, operations and founder's office internship, then growing into Data Science and AI/ML">
+<defs><linearGradient id="bg" x2="1"><stop stop-color="#0b0f15"/><stop offset="1" stop-color="#161a22"/></linearGradient></defs>
+<rect width="1200" height="234" rx="15" fill="url(#bg)"/><path d="M63 62H1137" stroke="#3a4e54" stroke-width="2"/><path d="M63 62H737" stroke="#90f3e0" stroke-width="2" stroke-dasharray="6 9"><animate attributeName="stroke-dashoffset" values="0;-60" dur="5s" repeatCount="indefinite"/></path>
+<g font-family="Arial,Helvetica,sans-serif">
+<circle cx="76" cy="62" r="8" fill="#93f7e8"/><circle cx="447" cy="62" r="8" fill="#93f7e8"/><circle cx="818" cy="62" r="8" fill="#b8aeff"/>
+<text x="62" y="108" font-family="monospace" font-size="13" letter-spacing="2" fill="#8cf2e4">01 / INNOVATION</text><text x="62" y="143" font-size="24" font-weight="700" fill="#f6f6f7">Think independently.</text><text x="62" y="173" font-size="14.8" fill="#9daab7">Solo competition finishes</text><text x="62" y="194" font-size="14.8" fill="#9daab7">across national events.</text>
+<text x="433" y="108" font-family="monospace" font-size="13" letter-spacing="2" fill="#8cf2e4">02 / OPERATIONS</text><text x="433" y="143" font-size="24" font-weight="700" fill="#f6f6f7">Make things happen.</text><text x="433" y="173" font-size="14.8" fill="#9daab7">Event operations and a</text><text x="433" y="194" font-size="14.8" fill="#9daab7">cross-functional internship.</text>
+<text x="804" y="108" font-family="monospace" font-size="13" letter-spacing="2" fill="#b8aeff">03 / NOW</text><text x="804" y="143" font-size="24" font-weight="700" fill="#f6f6f7">Learn from first principles.</text><text x="804" y="173" font-size="14.8" fill="#9daab7">Data Science, AI/ML, and</text><text x="804" y="194" font-size="14.8" fill="#9daab7">research-oriented projects.</text>
+</g><rect x=".6" y=".6" width="1198.8" height="232.8" rx="14" fill="none" stroke="#343c46"/>
+</svg>
